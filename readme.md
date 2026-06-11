@@ -13,3 +13,7 @@ Testing:
 - Verify the correctness of the output for both traversal methods.
 Programming Language:
 - Implement your solution in JavaScript.
+
+[This is the solution](https://github.com/EdemEssang/basic-graph-traversal/blob/main/graph_task.js)
+
+### you can fork the repo and manipulate as you wish to
